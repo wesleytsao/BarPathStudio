@@ -22,7 +22,7 @@ We believe your biometric movement data, gym environment, and training logs belo
 
 BarPath Studio requests access to your device's camera (`NSCameraUsageDescription`) solely to track barbell plate displacement and compute lifting velocity in real time.
 
-- **Volatile RAM Processing Only:** Live 60fps and 120fps camera frames (`CVPixelBuffer`) captured via Apple's `AVFoundation` framework are passed directly in volatile memory (RAM) to Apple's on-device `Vision` framework (`VNTrackObjectRequest`) and processed on the Apple Neural Engine (ANE) / GPU.
+- **Volatile RAM Processing Only:** Live 60fps high-speed camera frames (`CVPixelBuffer`) captured via Apple's `AVFoundation` framework are passed directly in volatile memory (RAM) to Apple's on-device `Vision` framework (`VNTrackObjectRequest`) and processed on the Apple Neural Engine (ANE) / GPU.
 - **No Video or Image Recording:** Camera frames are immediately discarded from memory as soon as each frame's normalized $(x, y)$ barbell plate coordinate is extracted. The App does **not** record, save, or export raw video files or photographs to disk or any external server.
 - **No Biometric or Facial Recognition:** The App tracks the geometric bounding box of a calibrated $0.45\text{m}$ ($450\text{mm}$) barbell plate end-cap. It never performs facial recognition, body pose identification, or biometric profiling.
 
